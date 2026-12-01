@@ -1,5 +1,5 @@
 def clear_screen():
-    for i in range(30):
+    for i in range(5):
         print()
 
 def draw_hangman(wrong):
